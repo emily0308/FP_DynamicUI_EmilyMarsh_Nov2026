@@ -51,7 +51,7 @@ Material:
     - _NormalStrength: 0.056
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _Smoothness: 1.25
+    - _Smoothness: 45.91
     - _Strength: 1.327
     m_Colors:
     - _Deep_Water: {r: 0.17795478, g: 0.36770943, b: 0.4056604, a: 1}
