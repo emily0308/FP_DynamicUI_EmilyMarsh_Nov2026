@@ -47,13 +47,13 @@ Material:
     m_Ints: []
     m_Floats:
     - _Depth: 24.17
-    - _Displacement: 0.00015
-    - _Metallic: 0.945
-    - _NormalStrength: 0.152
+    - _Displacement: 0.000075
+    - _Metallic: 1
+    - _NormalStrength: 0.127
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Smoothness: 435.42
-    - _Strength: 0.13
+    - _Strength: 0.14
     m_Colors:
     - _Deep_Water: {r: 0.4199893, g: 0.68962556, b: 0.735849, a: 1}
     - _Shallow_Water: {r: 0.44459763, g: 0.7399647, b: 0.9150943, a: 1}
