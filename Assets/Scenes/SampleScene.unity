@@ -5351,8 +5351,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 1.08}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 458, y: -360}
-  m_SizeDelta: {x: 243.9026, y: 116.9153}
+  m_AnchoredPosition: {x: 465, y: -361}
+  m_SizeDelta: {x: 219.5114, y: 99.1362}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &668344874
 MonoBehaviour:
@@ -5438,7 +5438,7 @@ MonoBehaviour:
   m_FillAmount: 1
   m_FillClockwise: 1
   m_FillOrigin: 0
-  m_UseSpriteMesh: 0
+  m_UseSpriteMesh: 1
   m_PixelsPerUnitMultiplier: 1
 --- !u!222 &668344876
 CanvasRenderer:
@@ -12917,43 +12917,43 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 124e91df9d2c9b845b11f871f1c58ddb, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 699
+      value: 596
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 124e91df9d2c9b845b11f871f1c58ddb, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -91
+      value: 197
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 124e91df9d2c9b845b11f871f1c58ddb, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 711
+      value: 761
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 124e91df9d2c9b845b11f871f1c58ddb, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.028002469
+      value: -0.14499195
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 124e91df9d2c9b845b11f871f1c58ddb, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.021333287
+      value: -0.13812384
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 124e91df9d2c9b845b11f871f1c58ddb, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.9992268
+      value: -0.73565584
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 124e91df9d2c9b845b11f871f1c58ddb, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.017506262
+      value: 0.6470778
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 124e91df9d2c9b845b11f871f1c58ddb, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 2.073
+      value: 82.796
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 124e91df9d2c9b845b11f871f1c58ddb, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -176.833
+      value: -196.005
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 124e91df9d2c9b845b11f871f1c58ddb, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: -2.389
+      value: 7.138
       objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: 124e91df9d2c9b845b11f871f1c58ddb, type: 3}
       propertyPath: m_StaticShadowCaster
@@ -16220,8 +16220,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -8.181}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 690.7, y: -192.63998}
-  m_SizeDelta: {x: 123.4149, y: 60.5808}
+  m_AnchoredPosition: {x: 685, y: -105}
+  m_SizeDelta: {x: 119.3975, y: 58.2182}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1882403824
 MonoBehaviour:
@@ -18493,8 +18493,8 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2129191133}
   m_LocalRotation: {x: -0, y: -0, z: 0.06610609, w: 0.9978126}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.4150424, y: 4.4190497, z: 3.3348298}
+  m_LocalPosition: {x: 0, y: 0, z: -0}
+  m_LocalScale: {x: 2.3510196, y: 4.301901, z: 3.2464235}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 822946430}
@@ -18502,8 +18502,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 7.581}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 483.75, y: -3.399994}
-  m_SizeDelta: {x: 217.982, y: 104.5143}
+  m_AnchoredPosition: {x: 414, y: 147}
+  m_SizeDelta: {x: 211.0778, y: 88.7991}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2129191135
 MonoBehaviour:
